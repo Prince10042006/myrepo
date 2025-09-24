@@ -1,0 +1,1 @@
+//WAP to append the specified element to the end of a Linked hash set.
