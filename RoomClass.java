@@ -6,6 +6,7 @@ class Room {
     private int roomno;
     private String roomtype;
     private double roomarea;
+    
     private boolean ACmachine;
     public void setData(int roomno, String roomtype, double roomarea, boolean ACmachine) {
         this.roomno = roomno;
